@@ -1,0 +1,44 @@
+# Backend (Gradle / Java)
+backend/.gradle/
+backend/build/
+backend/*.log
+backend/hs_err_pid*.log
+!backend/gradle/wrapper/gradle-wrapper.jar
+*.class
+*.hprof
+
+# Web admin (Next.js)
+web-admin/node_modules/
+web-admin/.next/
+web-admin/out/
+web-admin/next-env.d.ts
+web-admin/.env*.local
+
+mobile/flutter_*.log
+web-admin/npm_*.log
+
+# Mobile (Flutter)
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/build/
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/**/generated_plugin_registrant.dart
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Env / secrets
+.env
+.env.local
+*.pem
+
+node_modules/
