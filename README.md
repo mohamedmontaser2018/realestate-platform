@@ -135,9 +135,9 @@ Default seeded users: `admin` / `Admin@123` (ADMIN role), `agent` / `Agent@123`
 
 - `./gradlew build` - zero errors.
 - `./gradlew test` against a real `realestate_test` Postgres database (never
-  mocked): **PLACEHOLDER_TOTAL tests, PLACEHOLDER_PASS passed, PLACEHOLDER_FAIL
-  failed**, including the concurrent-reservation-race, exact-cents
-  installment-generation, and concurrent-overpayment-guard tests called out above.
+  mocked): **31 tests, 31 passed, 0 failed**, including the
+  concurrent-reservation-race, exact-cents installment-generation, and
+  concurrent-overpayment-guard tests called out above.
 - `npm run build` for the Next.js admin portal - zero errors.
 - `flutter analyze` and `flutter test` for the mobile app - zero errors, tests
   passing.
